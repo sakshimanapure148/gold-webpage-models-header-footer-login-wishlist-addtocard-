@@ -1,0 +1,63 @@
+
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'css/login.css' %}">
+
+<section class="login-section">
+
+    <div class="login-container">
+
+        <div class="login-heading">
+            <h1>Welcome Back</h1>
+            <p>Login to your Golden Glow account</p>
+        </div>
+
+        <form method="POST" action="">
+            {% csrf_token %}
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password"
+                       name="password"
+                       placeholder="Enter your password"
+                       required>
+            </div>
+
+            <div class="login-options">
+                <label>
+                    <input type="checkbox" name="remember">
+                    Remember Me
+                </label>
+
+                <a href="#">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="login-btn">
+                LOGIN
+            </button>
+
+        </form>
+
+        <div class="register-link">
+            <p>Don't have an account?
+                <a href="/register/">Create Account</a>
+            </p>
+        </div>
+
+        <div class="login-bottom">
+            <p>Experience the elegance of Golden Glow</p>
+        </div>
+
+    </div>
+
+</section>
+
+

@@ -1,0 +1,106 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Jewellery | Shopping Cart</title>
+    <link rel="stylesheet" href="{% static 'addtocard.css' %}">
+</head>
+<body>
+
+<header>
+    <div class="logo">GOLDEN <span>GLOW</span></div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Collections</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#" class="cart-link">Cart (2)</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h1>Shopping Cart</h1>
+    <p>Discover elegance in every detail.</p>
+</section>
+
+<div class="container">
+
+    <div class="cart-products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=500"
+                 alt="Gold Necklace">
+
+            <div class="product-info">
+                <h2>Elegant Gold Necklace</h2>
+                <p>22K Yellow Gold</p>
+                <p class="price">₹45,999</p>
+                <div class="quantity">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+                <a href="#" class="remove">Remove</a>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=500"
+                 alt="Gold Earrings">
+
+            <div class="product-info">
+                <h2>Traditional Gold Earrings</h2>
+                <p>22K Yellow Gold</p>
+                <p class="price">₹25,999</p>
+                <div class="quantity">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+                <a href="#" class="remove">Remove</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="order-summary">
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+            <span>Subtotal</span>
+            <span>₹71,998</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Delivery</span>
+            <span>FREE</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Discount</span>
+            <span>₹0</span>
+        </div>
+
+        <hr>
+
+        <div class="total">
+            <span>Total Amount</span>
+            <span>₹71,998</span>
+        </div>
+
+        <button class="checkout-btn">Proceed to Checkout</button>
+
+        <p class="secure">🔒 Secure & Safe Payment</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Golden Glow Jewellery. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
